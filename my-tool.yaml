@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: my-tool-web
-          image: ghcr.io/parumenn/my-tool-build:a14a85ec750f655130f6a06e410e21627ea396c6
+          image: ghcr.io/parumenn/my-tool-build:ec04ccb368af1a154e69cb1a71fd84263c1d02c3
           imagePullPolicy: Always
           ports:
             - containerPort: 80
