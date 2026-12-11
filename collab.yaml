@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: collab
-          image: ghcr.io/parumenn/my-tool-collab:79eaaf7d03707bca59abb8a2b4044d2562e28474
+          image: ghcr.io/parumenn/my-tool-collab:8e4ffb13311bcd94dc523d2a2db4292d3f69f00e
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
